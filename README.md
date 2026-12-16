@@ -4,11 +4,15 @@ Sitio web estático de Calçots del Tros, preparado para publicarse mediante Git
 
 ## Publicación
 
-Cada cambio enviado a la rama `main` activa el flujo de GitHub Actions y publica el sitio en:
+Cada cambio enviado a la rama `main` activa el flujo de GitHub Actions y publica el sitio mediante GitHub Pages.
+
+Mientras se completa la propagación DNS, la URL técnica es:
 
 `https://munevarmaria-ctrl.github.io/web-cal-ots/`
 
-En GitHub, habilita **Settings → Pages → Build and deployment → Source → GitHub Actions**.
+La URL canónica prevista es:
+
+`https://calçotsdeltros.es/`
 
 ## Archivos principales
 
